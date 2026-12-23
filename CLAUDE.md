@@ -35,3 +35,7 @@ npm run lint
 - **Geschmack:** filmisch, nicht kitschig. Keine Planeten. Nebel ist Akzent, nicht Tapete. Highlighting steuert den Fokus. Keine Emojis, keine Lens-Flare-Orgie, keine generischen Glassmorphism-Klischees.
 - **Privatsphäre:** Nur Inhalte aus `docs/content.md`. Niemals private Daten (Adresse, Telefon, Alter, Finanzen, Kunden-/Lead-Namen) ins Repo — das Repo ist die Quelle der öffentlichen Seite.
 - **Fragen statt raten** bei: neuen Inhalten/Claims, Deployment/Domain, neuen schweren Abhängigkeiten, Abweichungen von „entschieden" in `docs/konzept.md`.
+
+## Cloud-Sessions
+
+`scripts/cloud-setup.sh` installiert die npm-Pakete, automatisch per SessionStart-Hook und nur in der Cloud. In Claude Projects und in Sessions mit mehreren Repos laufen Repo-Hooks nicht: dort zuerst `bash scripts/cloud-setup.sh`.
